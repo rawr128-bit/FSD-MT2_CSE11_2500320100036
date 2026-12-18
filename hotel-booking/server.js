@@ -26,6 +26,8 @@ app.get('/', (req, res) => {
     res.send("Hotel Booking API is Running");
 });
 
+app.use('/api/bookings', require('./routes/bookingRoutes'));
+
 // Start server
 const PORT = process.env.PORT || 3000;
 
